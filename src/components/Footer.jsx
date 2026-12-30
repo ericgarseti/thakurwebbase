@@ -9,7 +9,7 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
           {/* About Brief */}
           <div className="space-y-6">
-            <h3 className="text-xl font-bold font-serif italic text-gold">Thakur Capital Advisors</h3>
+            <h3 className="text-xl font-bold font-serif italic text-gold">Thakur Capital Advisors LLP</h3>
             <p className="text-white/70 leading-relaxed text-sm">
               Strategic capital solutions for global growth. We act as a bridge for corporate excellence through data-driven insights and relationship-led advisory.
             </p>
@@ -48,7 +48,7 @@ const Footer = () => {
             <ul className="space-y-4 text-sm text-white/70">
               <li className="flex items-start space-x-3">
                 <MapPin className="text-gold shrink-0" size={18} />
-                <span>Wakad, Pune, Maharashtra, India</span>
+                <span>Office 103, First Floor, One Mall, Aundh-Ravet BRTS Road, Ravet - 412101</span>
               </li>
               <li className="flex items-center space-x-3">
                 <Phone className="text-gold shrink-0" size={18} />
@@ -56,14 +56,14 @@ const Footer = () => {
               </li>
               <li className="flex items-center space-x-3">
                 <Mail className="text-gold shrink-0" size={18} />
-                <span>thakurcapitaladvisors@gmail.com</span>
+                <span>tushar.thakur@thakurcapitaladvisors.com</span>
               </li>
             </ul>
           </div>
         </div>
 
         <div className="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-white/40">
-          <p>© {new Date().getFullYear()} Thakur Capital Advisors. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} Thakur Capital Advisors LLP. All rights reserved.</p>
           <div className="flex space-x-6 mt-4 md:mt-0">
             <a href="#" className="hover:text-white transition-colors">Privacy Policy</a>
             <a href="#" className="hover:text-white transition-colors">Terms of Service</a>

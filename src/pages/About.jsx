@@ -10,7 +10,7 @@ const About = () => {
     "@type": "AboutPage",
     "mainEntity": {
       "@type": "Organization",
-      "name": "Thakur Capital Advisors",
+      "name": "Thakur Capital Advisors LLP",
       "description": "Financial consultancy specializing in FDI, ECB, and corporate advisory."
     }
   };
@@ -37,7 +37,7 @@ const About = () => {
     <>
       <SEO 
         title="About Us | Our Mission & Expertise" 
-        description="Learn about Thakur Capital Advisors, our mission to drive financial excellence, and our specialized expertise in FDI/ECB and global capital solutions."
+        description="Learn about Thakur Capital Advisors LLP, our mission to drive financial excellence, and our specialized expertise in FDI/ECB and global capital solutions."
         schema={aboutSchema}
       />
 
@@ -95,7 +95,7 @@ const About = () => {
               </h2>
               <div className="space-y-6 text-white/80 text-lg">
                 <p>
-                  Thakur Capital Advisors specializes in complex cross-border financial instruments. We provide end-to-old support for Foreign Direct Investment (FDI) and External Commercial Borrowings (ECB).
+                  Thakur Capital Advisors LLP specializes in complex cross-border financial instruments. We provide end-to-old support for Foreign Direct Investment (FDI) and External Commercial Borrowings (ECB).
                 </p>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   {[

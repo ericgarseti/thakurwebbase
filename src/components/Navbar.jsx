@@ -30,7 +30,7 @@ const Navbar = () => {
         <div className="flex justify-between items-center">
           <Link to="/" className="flex items-center space-x-2">
             <span className={`text-2xl font-bold font-serif ${scrolled ? 'text-navy' : 'text-white'}`}>
-              THAKUR CAPITAL
+              Thakur Capital Advisors LLP
             </span>
           </Link>
 

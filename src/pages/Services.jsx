@@ -20,7 +20,7 @@ const Services = () => {
     "@type": "Service",
     "provider": {
       "@type": "Organization",
-      "name": "Thakur Capital Advisors"
+      "name": "Thakur Capital Advisors LLP"
     },
     "serviceType": "Financial Advisory",
     "areaServed": "Global"

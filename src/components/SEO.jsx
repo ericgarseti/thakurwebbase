@@ -2,7 +2,7 @@ import React from 'react';
 import { Helmet } from 'react-helmet-async';
 
 const SEO = ({ title, description, schema }) => {
-  const fullTitle = `${title} | Thakur Capital Advisors`;
+  const fullTitle = `${title} | Thakur Capital Advisors LLP`;
   const siteUrl = "https://thakurcapitaladvisors.com";
 
   return (

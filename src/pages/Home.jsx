@@ -10,14 +10,16 @@ const Home = () => {
   const homeSchema = {
     "@context": "https://schema.org",
     "@type": "FinancialService",
-    "name": "Thakur Capital Advisors",
+    "name": "Thakur Capital Advisors LLP LLP",
     "url": "https://thakurcapitaladvisors.com",
     "logo": "https://thakurcapitaladvisors.com/logo.png",
     "description": "Strategic Capital Solutions for Global Growth. Investment Banking & Corporate Finance in Pune.",
     "address": {
       "@type": "PostalAddress",
-      "addressLocality": "Wakad",
-      "addressRegion": "Pune",
+      "streetAddress": "Office 103, First Floor, One Mall, Aundh-Ravet BRTS Road",
+      "addressLocality": "Ravet",
+      "postalCode": "412101",
+      "addressRegion": "Maharashtra",
       "addressCountry": "IN"
     },
     "telephone": "+91-9960282824"
@@ -27,7 +29,7 @@ const Home = () => {
     <>
       <SEO 
         title="Strategic Capital Solutions for Global Growth" 
-        description="Thakur Capital Advisors provides expert investment banking, M&A advisory, and corporate finance solutions in Pune, India."
+        description="Thakur Capital Advisors LLP provides expert investment banking, M&A advisory, and corporate finance solutions in Pune, India."
         schema={homeSchema}
       />
 
@@ -95,9 +97,9 @@ const Home = () => {
             transition={{ duration: 0.8 }}
           >
             <h2 className="text-gold font-semibold tracking-wider uppercase mb-4 text-sm">Empowering Your Vision</h2>
-            <h3 className="text-3xl md:text-4xl font-bold mb-6 text-navy">Thakur Capital Advisors: Your Strategic Financial Partner</h3>
+            <h3 className="text-3xl md:text-4xl font-bold mb-6 text-navy">Thakur Capital Advisors LLP: Your Strategic Financial Partner</h3>
             <p className="text-gray-600 mb-6 leading-relaxed text-lg">
-              Founded on the principles of integrity and excellence, Thakur Capital Advisors serves as a pivotal bridge for corporate growth in the global marketplace.
+              Founded on the principles of integrity and excellence, Thakur Capital Advisors LLP serves as a pivotal bridge for corporate growth in the global marketplace.
             </p>
             <p className="text-gray-600 mb-8 leading-relaxed">
               We provide data-driven insights combined with relationship-led advisory to handle the most complex financial requirements of modern enterprises. From capital raising to strategic M&A, our focus remains on long-term value creation.
@@ -241,15 +243,8 @@ const Home = () => {
 
       {/* Founder Section */}
       <section className="section-container">
-        <div className="bg-navy rounded-3xl overflow-hidden flex flex-col lg:flex-row shadow-2xl">
-          <div className="lg:w-1/2">
-            <img 
-              src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" 
-              alt="Founder" 
-              className="w-full h-full object-cover min-h-[400px]"
-            />
-          </div>
-          <div className="lg:w-1/2 p-12 lg:p-20 flex flex-col justify-center">
+        <div className="bg-navy rounded-3xl overflow-hidden shadow-2xl">
+          <div className="p-12 lg:p-20 flex flex-col justify-center">
             <h4 className="text-gold uppercase tracking-widest font-semibold mb-4 text-sm">Our Leadership</h4>
             <h3 className="text-3xl md:text-4xl font-bold text-white mb-6 font-serif uppercase tracking-tight">Principal Advisor</h3>
             <p className="text-white/70 italic text-xl mb-8 leading-relaxed">
@@ -296,21 +291,13 @@ const Home = () => {
             <h4 className="text-gold font-semibold tracking-wider uppercase mb-3 text-xs">Vision & Leadership</h4>
             <h2 className="text-3xl md:text-4xl font-bold text-navy uppercase tracking-tight">Chairman's Message</h2>
           </div>
-          <div className="bg-white rounded-3xl p-8 md:p-16 shadow-xl border border-gray-100/50 flex flex-col md:flex-row items-center gap-12 relative">
+          <div className="bg-white rounded-3xl p-8 md:p-16 shadow-xl border border-gray-100/50 relative">
             <div className="absolute top-0 right-0 w-24 h-24 bg-gold/5 rounded-bl-[100px]" />
-            
-            <div className="w-48 h-48 md:w-64 md:h-64 rounded-2xl overflow-hidden shadow-md shrink-0 border-2 border-gold/20">
-              <img 
-                src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" 
-                alt="Chairman" 
-                className="w-full h-full object-cover"
-              />
-            </div>
             
             <div className="flex-1">
               <span className="text-gold font-serif text-6xl leading-none block -mt-4 mb-2">“</span>
               <p className="text-navy font-serif italic text-lg md:text-xl leading-relaxed mb-6">
-                At Thakur Capital Advisors, we believe that strategic financial planning combined with robust execution holds the key to global scaling. Our focus is to deliver exceptional cross-border advisory, helping organizations navigate complex capital structures, secure foreign funding, and optimize their capital allocation strategies. We stand committed as long-term partners in your enterprise growth journey.
+                At Thakur Capital Advisors LLP, we believe that strategic financial planning combined with robust execution holds the key to global scaling. Our focus is to deliver exceptional cross-border advisory, helping organizations navigate complex capital structures, secure foreign funding, and optimize their capital allocation strategies. We stand committed as long-term partners in your enterprise growth journey.
               </p>
               <div>
                 <p className="text-navy font-bold text-xl">Mr. Thakur</p>
@@ -327,7 +314,7 @@ const Home = () => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
           <h3 className="text-3xl md:text-5xl font-bold text-white mb-8">Ready to Scale Your Enterprise?</h3>
           <p className="text-white/60 text-lg mb-10 max-w-2xl mx-auto">
-            Partner with Thakur Capital Advisors for strategic financial solutions that navigate the complexities of global capital markets.
+            Partner with Thakur Capital Advisors LLP for strategic financial solutions that navigate the complexities of global capital markets.
           </p>
           <Link to="/contact" className="btn-primary text-lg px-10 py-5">
             Schedule a Consultation

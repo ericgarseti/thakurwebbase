@@ -9,7 +9,7 @@ const Industries = () => {
   const industriesSchema = {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    "name": "Sectors Served by Thakur Capital Advisors",
+    "name": "Sectors Served by Thakur Capital Advisors LLP",
     "itemListElement": sectors.map((sector, index) => ({
       "@type": "ListItem",
       "position": index + 1,
